@@ -3,6 +3,7 @@
 Omdat de site erg simpel maar overzichtelijk in elkaar zit gaf de lighthouse audit het 100%. Het zwart op wit is duidelijk te lezen, maar je kan ook erg gemakkelijk andere themas aanzetten die mogelijk beter voor je werken, hetzelfde verhaal dat het heel makkelijk is om je lettertype te vergroten en verkleinen als dat nodig is. Ik heb mogelijk een iets te goede/simpele site uitgekozen.
 
 **Handmatig testen**
+
 _Checklist_
 * Use plain language and avoid figures of speech, idioms, and complicated metaphors: Hoewel dit niet het geval is met sommige verhalen/titels zodra je dieper de site ingaat, is de homepagina erg duidelijk in hun taalgebruik. Movies gaat naar de lijst met fanfiction over movies, games naar fanfictions over games, zelfde verhaal met de updates en beschrijvingen die verder op de homepagina staan.
 * Make sure that button, a, and label element content is unique and descriptive: Hoewel het voor veel gebruikers wel duidelijk is dat de tekst met de >> ervoor de links zijn bijvoorbeeld, hadden ze zit iets duidelijker kunnen maken op de homepagina. Op de overview paginas zijn de links wel netjes onderstreept en krijgen een rode achtergrond met witte letters als je eroverheen hovert. De buttons op individuele paginas van verhalen zijn wel vrij duidelijk buttons.
