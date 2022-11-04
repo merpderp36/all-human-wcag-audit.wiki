@@ -90,6 +90,7 @@ Ook hier zijn ze vrij duidelijk mee, in hoeverre er "click here"s en "read more"
 * Ensure sufficient space between interactive items in order to provide a scroll area: There sure is!
 
 _Handmatig_
+
 Grootste deel is hiervoor al besproken. Je kan vrijwel alles bereiken door er vrolijk heen te tabben.
 Met de screenreader is het duidelijk wat je aan het selecteren bent? Voorlezen lijkt ie niet te doen though helaas (of ik ben gewoon te slecht met said screenreader, eerste keer dat ik hem gebruik...)
 
